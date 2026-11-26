@@ -1,0 +1,5 @@
+node_modules/
+dist/
+data/kroma-db.json
+.DS_Store
+.env

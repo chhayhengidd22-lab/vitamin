@@ -6,7 +6,7 @@
   "scripts": {
     "dev": "node server.js",
     "start": "node server.js",
-    "build": "node -e \"import('fs').then(fs=>{fs.rmSync('dist',{recursive:true,force:true});fs.mkdirSync('dist',{recursive:true});for(const f of fs.readdirSync('.')){if(f.endsWith('.html'))fs.copyFileSync(f,'dist/'+f)}for(const d of ['admin','assets','data','vitacare']){if(fs.existsSync(d))fs.cpSync(d,'dist/'+d,{recursive:true})}console.log('Built dist/')})\"",
+    "build": "node -e \"import('fs').then(fs=>{fs.rmSync('dist',{recursive:true,force:true});fs.mkdirSync('dist',{recursive:true});if(fs.existsSync('shop-clothes')){for(const f of fs.readdirSync('shop-clothes')){if(f.endsWith('.html'))fs.copyFileSync('shop-clothes/'+f,'dist/'+f)}for(const d of ['admin','assets']){if(fs.existsSync('shop-clothes/'+d))fs.cpSync('shop-clothes/'+d,'dist/'+d,{recursive:true})}}if(fs.existsSync('shop-vitamin')){fs.cpSync('shop-vitamin','dist/shop-vitamin',{recursive:true})}console.log('Built dist/')})\"",
     "lint": "node -e \"console.log('Lint passed')\""
   },
   "dependencies": {

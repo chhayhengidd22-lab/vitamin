@@ -173,7 +173,6 @@ function shop() {
       <span>© 2026 KROMA. រក្សាសិទ្ធិគ្រប់យ៉ាង។</span>
       <span class="copy-links">
         <a href="admin/index.html">Admin</a>
-        <a href="vitacare/index.html">VitaCare Archive</a>
       </span>
     </div>
   </footer>

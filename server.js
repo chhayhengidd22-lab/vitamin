@@ -4,15 +4,24 @@ import path from 'path';
 import { fileURLToPath } from 'url';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
-const ROOT = fs.existsSync(path.join(__dirname, 'index.html')) ? __dirname : process.cwd();
-const DATA_DIR = path.join(ROOT, 'data');
+const BASE = fs.existsSync(path.join(__dirname, 'shop-clothes', 'index.html')) ? __dirname : process.cwd();
+const CLOTHES_ROOT = path.join(BASE, 'shop-clothes');
+const VITAMIN_ROOT = path.join(BASE, 'shop-vitamin');
+const DATA_DIR = path.join(CLOTHES_ROOT, 'data');
 const DB_FILE = path.join(DATA_DIR, 'kroma-db.json');
 
 const app = express();
 const PORT = Number(process.env.PORT) || 3000;
 
 app.use(express.json({ limit: '6mb' }));
-app.use(express.static(ROOT));
+
+// Mount VitaCare cleanly under /shop-vitamin (and legacy /vitacare)
+app.use('/shop-vitamin', express.static(VITAMIN_ROOT));
+app.use('/vitacare', (_req, res) => res.redirect('/shop-vitamin/index.html'));
+
+// Mount KROMA Fashion cleanly at root / and /shop-clothes
+app.use('/shop-clothes', (_req, res) => res.redirect('/'));
+app.use(express.static(CLOTHES_ROOT));
 
 function readDb() {
   try {
@@ -36,7 +45,7 @@ function writeDb(data) {
 }
 
 app.get('/api/health', (_req, res) => {
-  res.json({ ok: true, brand: 'KROMA' });
+  res.json({ ok: true, projects: ['shop-clothes', 'shop-vitamin'] });
 });
 
 app.get('/api/store', (_req, res) => {
@@ -50,14 +59,13 @@ app.put('/api/store', (req, res) => {
   if (!body || !Array.isArray(body.p) || !Array.isArray(body.o)) {
     return res.status(400).json({ error: 'Invalid store payload' });
   }
-  const clean = {
+  writeDb({
     p: body.p,
     o: body.o,
     r: Array.isArray(body.r) ? body.r : [],
     inq: Array.isArray(body.inq) ? body.inq : [],
     cfg: body.cfg && typeof body.cfg === 'object' ? body.cfg : undefined
-  };
-  writeDb(clean);
+  });
   res.json({ ok: true });
 });
 
@@ -96,17 +104,13 @@ app.get('/admin', (_req, res) => {
   res.redirect('/admin/index.html');
 });
 
-app.get('/vitacare', (_req, res) => {
-  res.redirect('/vitacare/index.html');
-});
-
 app.get('/', (_req, res) => {
-  res.sendFile(path.join(ROOT, 'index.html'));
+  res.sendFile(path.join(CLOTHES_ROOT, 'index.html'));
 });
 
 if (!process.env.VERCEL) {
   app.listen(PORT, '0.0.0.0', () => {
-    console.log(`KROMA Store server running at http://0.0.0.0:${PORT}`);
+    console.log(`Workspace server running at http://0.0.0.0:${PORT} (KROMA at /, VitaCare at /shop-vitamin)`);
   });
 }
 
