@@ -1,0 +1,6 @@
+[{"id":"VC-1001","customer":"Sokha Chan","date":"2026-10-29","status":"delivered","items":[{"id":1,"qty":2},{"id":2,"qty":1}]},
+{"id":"VC-1002","customer":"Dara Kim","date":"2026-10-30","status":"shipping","items":[{"id":4,"qty":1}]},
+{"id":"VC-1003","customer":"Sreyneang Lim","date":"2026-11-01","status":"processing","items":[{"id":1,"qty":3}]},
+{"id":"VC-1004","customer":"Vuthy Heng","date":"2026-11-02","status":"pending","items":[{"id":2,"qty":2},{"id":4,"qty":1}]},
+{"id":"VC-1005","customer":"Malis Ouk","date":"2026-11-03","status":"pending","items":[{"id":3,"qty":1}]},
+{"id":"VC-1006","customer":"Rithy Sao","date":"2026-11-03","status":"cancelled","items":[{"id":1,"qty":1}]}]

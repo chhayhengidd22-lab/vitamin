@@ -1,0 +1,99 @@
+@import url('https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Noto+Sans+Khmer:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap');
+
+:root {
+  --bg: #FAF9F6;
+  --surface: #FFFFFF;
+  --surface-alt: #F2F4EF;
+  --border: #E4E7DF;
+  --border-strong: #C7CFC0;
+  --ink: #18201B;
+  --muted: #525C56;
+  --green: #1B4D3E;
+  --green-hover: #143B2F;
+  --sage: #E6ECE2;
+  --beige: #F3EFE7;
+  --amber: #9A6F38;
+  --danger: #B42318;
+  --r: 10px;
+  --r-sm: 6px;
+  --max: 1240px;
+  --font: 'Plus Jakarta Sans', 'Noto Sans Khmer', sans-serif;
+  --head: 'Fraunces', 'Noto Sans Khmer', serif;
+  --mono: 'JetBrains Mono', monospace;
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+
+html { -webkit-font-smoothing: antialiased; -moz-osx-font-smoothing: grayscale; }
+
+body {
+  margin: 0;
+  font-family: var(--font);
+  font-size: 15.5px;
+  color: var(--ink);
+  background: var(--bg);
+  line-height: 1.65;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+main { flex: 1; }
+
+h1, h2, h3 {
+  font-family: var(--head);
+  font-weight: 600;
+  letter-spacing: -0.015em;
+  line-height: 1.25;
+  color: var(--ink);
+  margin: 0 0 0.55em;
+  text-wrap: balance;
+}
+
+h1 { font-size: clamp(1.9rem, 3.2vw, 2.75rem); }
+h2 { font-size: clamp(1.35rem, 2.2vw, 1.85rem); }
+h3 { font-size: 1.08rem; }
+
+p { margin: 0 0 1em; max-width: 68ch; }
+img { max-width: 100%; display: block; }
+a { color: var(--green); text-underline-offset: 3px; }
+a:hover { color: var(--green-hover); }
+
+:focus-visible {
+  outline: 2px solid var(--green);
+  outline-offset: 2px;
+}
+
+.container {
+  max-width: var(--max);
+  margin: 0 auto;
+  padding: 0 24px;
+}
+
+.section { padding: 4rem 0; }
+.section-tight { padding: 2.5rem 0; }
+.section-head {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 1rem;
+  flex-wrap: wrap;
+  margin-bottom: 1.75rem;
+  padding-bottom: 0.9rem;
+  border-bottom: 1px solid var(--border);
+}
+.section-head h2 { margin: 0; }
+
+.tabular { font-variant-numeric: tabular-nums; }
+
+@media (max-width: 640px) {
+  .container { padding: 0 16px; }
+  .section { padding: 2.5rem 0; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *:not(.track), *::before, *::after {
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+  }
+}

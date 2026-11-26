@@ -1,0 +1,60 @@
+@keyframes rise {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: none; }
+}
+
+@keyframes bump {
+  40% { transform: scale(1.2); }
+}
+
+.hero h1, .hero p, .hero-cta-row {
+  animation: rise 0.45s cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+.hero p { animation-delay: 0.08s; }
+.hero-cta-row { animation-delay: 0.16s; }
+
+.bump {
+  display: inline-block;
+  animation: bump 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.toast {
+  animation: rise 0.2s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.slider-controls {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+}
+
+.slider-controls button[aria-pressed="true"] {
+  background: var(--green);
+  border-color: var(--green);
+  color: #fff;
+}
+
+.marquee {
+  overflow: hidden;
+  padding: 0.25rem 0 0.75rem;
+}
+
+.track {
+  display: grid;
+  grid-auto-flow: column;
+  grid-auto-columns: calc((100% - 3 * 1.5rem) / 4);
+  gap: 1.5rem;
+  will-change: transform;
+}
+
+@media (max-width: 1024px) {
+  .track { grid-auto-columns: calc((100% - 1.5rem) / 2); }
+}
+
+@media (max-width: 540px) {
+  .track { grid-auto-columns: 100%; gap: 1rem; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * { animation: none !important; }
+}
