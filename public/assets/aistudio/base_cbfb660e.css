@@ -1,0 +1,32 @@
+/* BASE — design tokens (colors/fonts), reset, buttons, inputs, toast, language switch. Shared by store & admin. */
+:root{--bg:#F1F2F4;--surf:#fff;--ink:#12122A;--mut:#5d5f78;--ind:#232A7A;--red:#D8342B;--line:rgba(18,18,42,.14);box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0F1020;--surf:#191B33;--ink:#EDEEF7;--mut:#9ea1c4;--ind:#3b46c4;--line:rgba(237,238,247,.16)}}
+html{scroll-padding-top:env(safe-area-inset-top,0px);scroll-behavior:smooth}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 16px/1.7 'Kantumruy Pro',system-ui,sans-serif}
+button,input,select{font:inherit;color:inherit}
+button{cursor:pointer}
+:focus-visible{outline:3px solid var(--red);outline-offset:2px}
+.brand{font:800 1.5rem/1 'Syne',sans-serif;letter-spacing:.04em}
+.btn{background:var(--ink);color:var(--bg);border:0;padding:.7rem 1.4rem;border-radius:999px;font-weight:600;transition:transform .2s}
+.btn:active{transform:scale(.96)}
+.btn.red{background:var(--red);color:#fff}
+.btn.ghost{background:transparent;color:var(--ink);border:1.5px solid var(--ink)}
+.btn.sm{padding:.3rem .9rem;font-size:.85rem}
+.empty{color:var(--mut);padding:2rem 0}
+.in{width:100%;padding:.6rem .8rem;border:1.5px solid var(--line);border-radius:8px;background:var(--bg);margin:.3rem 0}
+.toast{position:fixed;left:50%;bottom:calc(1.2rem + env(safe-area-inset-bottom,0px));transform:translate(-50%,200%);background:var(--ink);color:var(--bg);padding:.7rem 1.2rem;border-radius:99px;z-index:60;transition:transform .35s;max-width:90vw}
+.toast.on{transform:translate(-50%,0)}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.hero h1 span i,.hero p,.hero .row{transform:none;opacity:1}}
+:root{--bg:#F3F3F1;--ink:#0B0D24;--mut:#6b6d82;--ind:#12163f;--red:#C23B2E;--gold:#B8975A;--line:rgba(11,13,36,.12)}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#090A1A;--surf:#12142C;--ink:#ECEBF2;--mut:#9a9cbc;--ind:#0b0e2e;--line:rgba(236,235,242,.14)}}
+body{-webkit-font-smoothing:antialiased;letter-spacing:.005em}
+.brand{font-weight:700;letter-spacing:.32em;font-size:1.35rem}
+.btn{border-radius:2px;letter-spacing:.04em;padding:.85rem 1.8rem;transition:transform .2s,background .25s,color .25s}
+.btn.red{background:var(--ink);color:var(--bg)}
+.btn.ghost{border-width:1px}
+.btn.sm{padding:.45rem 1rem}
+.lang{display:inline-flex;border:1px solid var(--line);border-radius:2px;background:none;padding:0;overflow:hidden}
+.lang b{padding:.3rem .6rem;font-size:.75rem;font-weight:600;letter-spacing:.06em;color:var(--mut)}
+.lang b.on{background:var(--ink);color:var(--bg)}
+html[lang=en] body{font-family:'Jost','Kantumruy Pro',sans-serif}

@@ -1,0 +1,28 @@
+/* ENGLISH TRANSLATIONS — key = Khmer source text, value = English. */
+DICT.en={
+'បណ្តុំរដូវកាល ២០២៦ ដេរពីក្រណាត់ជ្រើសរើស កាត់ដេរយ៉ាងប៉ិនប្រសប់ ស្អាតសាមញ្ញ តែមានតម្លៃ។':'The 2026 season collection. Selected fabrics, carefully cut and sewn. Simple, beautiful and made to last.',
+'ស្លៀកពាក់':'Dress with','ឲ្យមានរឿង':'a story','មើលបណ្តុំថ្មី':'Explore the collection','ចូលទៅ Admin':'Admin panel','បណ្តុំថ្មីៗ':'The new collection','បណ្តុំ':'Collection',
+'កន្ត្រករបស់អ្នក':'Your cart','កន្ត្រកនៅទទេ។ ជ្រើសរើសទំនិញដើម្បីចាប់ផ្តើម។':'Your cart is empty. Pick something to get started.','ដាក់ក្នុងកន្ត្រក':'Add to cart','បានដាក់ក្នុងកន្ត្រក':'Added to cart','កន្ត្រក':'Cart',
+'ក្រមា ស្ទីល':'Krama Style','ដេរនៅកម្ពុជា':'Made in Cambodia',
+'ដឹកជញ្ជូនទូទាំងប្រទេស':'Nationwide delivery','ដឹកដល់ផ្ទះរបស់អ្នក':'Delivered to your door','ប្តូរទំហំបានក្នុង ៧ ថ្ងៃ':'Size exchange within 7 days','បើទំហំមិនសមនឹងអ្នក':'If the size is not right','ក្រណាត់ជ្រើសរើស':'Selected fabrics','ទន់ ស្រាល ស្លៀកស្រួល':'Soft, light, easy to wear',
+'ទាំងអស់':'All','អាវក្រៅ':'Jackets','អាវ':'Tops','ខោ':'Pants','រ៉ូប':'Dresses','ថ្មី':'New','នៅសល់ ':'In stock: ','អស់ស្តុក':'Sold out','មិនទាន់មានទំនិញក្នុងប្រភេទនេះទេ។':'No products in this category yet.',
+'អាវយឺតក្រមា Indigo':'Krama Indigo Tee','អាវពណ៌ក្រហមស្រាល':'Light Red Shirt','ខោជើងវែង Linen':'Linen Trousers','ខោខ្លី Summer':'Summer Shorts','រ៉ូបវែង Phnom Penh':'Phnom Penh Long Dress','រ៉ូបសក្រមា':'Krama Dress','អាវក្រៅ Bomber':'Bomber Jacket','អាវក្រៅ Denim':'Denim Jacket','(លុបហើយ)':'(deleted)','សុខា':'Sokha','ដារ៉ា':'Dara','ស្រីពៅ':'Sreypov',
+'រឿងរបស់យើង':'Our story','KROMA កើតពីក្តីស្រលាញ់ក្រមា និងសម្លៀកបំពាក់ដែលស្លៀកបានរាល់ថ្ងៃ។ យើងរចនាឲ្យសាមញ្ញ កាត់ដេរឲ្យស្អាត ហើយជ្រើសក្រណាត់ដែលស្រួលស្លៀកក្នុងអាកាសធាតុនៅកម្ពុជា។':'KROMA grew out of a love for the krama and for clothes you can wear every day. We design simply, sew carefully, and choose fabrics that feel right in the climate of Cambodia.',
+'សម្លៀកបំពាក់ទំនើប ដែលមានស្នាមដៃខ្មែរ។':'Modern clothing with a Khmer touch.','ទំនាក់ទំនង':'Contact','ហាង':'Store','ម៉ោង ៩:០០ – ២០:០០ រាល់ថ្ងៃ':'Open 9:00 – 20:00 daily','រក្សាសិទ្ធិគ្រប់យ៉ាង។':'All rights reserved.',
+'បិទ':'Close','ដក':'Remove','បន្ថែមទំនិញថ្មី':'Add new product','បន្ថែម':'Add','សរុប':'Total','ឈ្មោះរបស់អ្នក':'Your name','លេខទូរស័ព្ទ':'Phone number','ការបញ្ជាទិញ':'Orders','បានបញ្ជាទិញ! យើងនឹងទាក់ទងអ្នកឆាប់ៗ':'Order placed! We will contact you soon.','បញ្ជាទិញ':'Place order','សូមបញ្ចូលឈ្មោះ និងលេខទូរស័ព្ទ':'Please enter your name and phone number','ស្តុកមិនគ្រប់គ្រាន់':'Not enough stock',
+'ចូលដើម្បីគ្រប់គ្រងហាង។':'Sign in to manage your store.','លេខសម្ងាត់សាកល្បង៖':'Demo password:','លេខសម្ងាត់មិនត្រឹមត្រូវ':'Incorrect password','លេខសម្ងាត់':'Password','ចូល':'Sign in','← ត្រឡប់ទៅហាង':'← Back to store','ចាកចេញ':'Sign out',
+'ផ្ទាំងទូទៅ':'Dashboard','ទំនិញ':'Products','ចំណូលសរុប':'Total revenue','ស្តុកជិតអស់':'Low stock','ចំនួនលក់តាមប្រភេទ':'Units sold by category',
+'កែប្រែទំនិញ':'Edit product','ឈ្មោះ':'Name','ប្រភេទ':'Category','តម្លៃ ($)':'Price ($)','តម្លៃ':'Price','ស្តុក':'Stock','ពណ៌':'Color','រក្សាទុក':'Save','កែ':'Edit','លុបទំនិញនេះ?':'Delete this product?','បានលុប':'Deleted','លុប':'Delete','បានរក្សាទុក':'Saved','បានកែស្ថានភាព':'Status updated','សូមបំពេញព័ត៌មានឲ្យគ្រប់':'Please fill in all fields',
+'អតិថិជន':'Customer','ស្ថានភាព':'Status','កំពុងដឹក':'Shipping','បានដល់':'Delivered','មិនទាន់មានការបញ្ជាទិញទេ។':'No orders yet.',
+'ស្វែងរកទំនិញ...':'Search products...','ស្វែងរក':'Search','តម្រៀប':'Sort','ថ្មីបំផុត':'Newest','តម្លៃ ទាប → ខ្ពស់':'Price: low → high','តម្លៃ ខ្ពស់ → ទាប':'Price: high → low',
+'ក្រណាត់មួយផ្ទាំង រឿងរ៉ាវមួយជីវិត':'One cloth, a lifetime of stories',
+'ក្រមាជានិមិត្តរូបនៃភាពសាមញ្ញ និងភាពស្វាហាប់របស់ខ្មែរ។ KROMA យកស្មារតីនោះមករចនាជាសម្លៀកបំពាក់ទំនើប ស្អាតសាមញ្ញ ស្លៀកបានរាល់ថ្ងៃ ហើយមានតម្លៃយូរអង្វែង។':'The krama is a symbol of Khmer simplicity and vitality. KROMA carries that spirit into modern clothing: simple, beautiful, wearable every day and made to last.',
+'ទិន្នន័យ':'Data','ទាញយកទិន្នន័យទំនិញ និងការបញ្ជាទិញទុកជាមុន។':'Download your products and orders as a backup.','ទាញយក (JSON)':'Download (JSON)','កំណត់ឡើងវិញ':'Reset','កំពុងទាញយក...':'Downloading...','កំណត់ទិន្នន័យទាំងអស់ឡើងវិញ?':'Reset all data to the demo?','បានកំណត់ឡើងវិញ':'Reset done',
+'ជ្រើសទំហំ':'Select size',
+'ទំហំ':'Size',
+'អាសយដ្ឋានដឹកជញ្ជូន':'Shipping address',
+'ដឹកជញ្ជូនឥតគិតថ្លៃសម្រាប់ការទិញលើស ':'Free shipping on orders over ',
+'ទិញបន្ថែម ':'Spend ',
+' ដើម្បីទទួលបានការដឹកជញ្ជូនឥតគិតថ្លៃ':' more to get free shipping',
+'អ្នកទទួលបានការដឹកជញ្ជូនឥតគិតថ្លៃ!':'You have unlocked free shipping!'
+};

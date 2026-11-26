@@ -1,0 +1,12 @@
+{
+  "name": "shop-clothes",
+  "version": "1.0.0",
+  "description": "បើក `index.html` (ហាង) និង `admin/index.html` (Admin)។ ពេលបើក Admin ដំបូង ត្រូវបង្កើតគណនីម្ចាស់ហាង (គ្មានលេខសម្ងាត់លំនាំដើមទេ)។ Open `index.html` for the store and `admin/index.html` for the dashboard. On first visit the admin asks you to create the owner account (no default password).",
+  "license": "ISC",
+  "author": "",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  }
+}

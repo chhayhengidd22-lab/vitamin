@@ -1,1 +1,39 @@
-<!doctype html><html lang="km"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>VitaCare Admin</title><link rel="stylesheet" href="../assets/css/base.css"><link rel="stylesheet" href="../assets/css/layout.css"><link rel="stylesheet" href="../assets/css/components.css"><link rel="stylesheet" href="../assets/css/admin.css"></head><body><div class="adm"><nav class="side" id="side" aria-label="Admin"></nav><main class="adm-main"><div class="adm-top" id="top"></div><h1 data-i18n="a.dash"></h1><div id="stats" class="stats"></div><div class="split"><section class="card"><h2 data-i18n="a.chart"></h2><div id="chart" class="bars"></div></section><section class="card"><h2 data-i18n="a.top"></h2><ol id="topn" class="top-list"></ol></section></div><section class="adm-section"><h2 data-i18n="a.recent"></h2><div class="tbl-wrap"><table><thead><tr><th>ID</th><th data-i18n="a.customer"></th><th data-i18n="a.status"></th><th data-i18n="a.total"></th></tr></thead><tbody id="recent"></tbody></table></div></section></main></div><script type="module" src="../assets/js/admin/dashboard.js"></script></body></html>
+<!DOCTYPE html>
+<html lang="km">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>KROMA Admin</title>
+<meta name="robots" content="noindex,nofollow">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><rect width=%22100%22 height=%22100%22 fill=%22%2312163f%22/><text x=%2250%22 y=%2268%22 text-anchor=%22middle%22 fill=%22%23B8975A%22 font-family=%22serif%22 font-size=%2254%22>K</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Kantumruy+Pro:wght@400;500;600;700&family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,600&family=Jost:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/css/base.css">
+<link rel="stylesheet" href="../assets/css/admin.css">
+</head>
+<body>
+<div id="app"></div>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<noscript>Please enable JavaScript to use this site. / សូមបើក JavaScript។</noscript>
+<script src="../assets/js/config.js"></script>
+<script src="../assets/js/data/seed.js"></script>
+<script src="../assets/js/core/storage.js"></script>
+<script src="../assets/js/core/utils.js"></script>
+<script src="../assets/js/core/i18n.js"></script>
+<script src="../assets/js/i18n/en.js"></script>
+<script src="../assets/js/admin/lang.js"></script>
+<script src="../assets/js/admin/auth.js"></script>
+<script src="../assets/js/admin/shell.js"></script>
+<script src="../assets/js/admin/pages/dashboard.js"></script>
+<script src="../assets/js/admin/pages/products.js"></script>
+<script src="../assets/js/admin/pages/orders.js"></script>
+<script src="../assets/js/admin/pages/customers.js"></script>
+<script src="../assets/js/admin/pages/inquiries.js"></script>
+<script src="../assets/js/admin/pages/users.js"></script>
+<script src="../assets/js/admin/pages/settings.js"></script>
+<script src="../assets/js/admin/pages/activity.js"></script>
+<script src="../assets/js/admin/events.js"></script>
+<script src="../assets/js/admin/main.js"></script>
+</body>
+</html>
